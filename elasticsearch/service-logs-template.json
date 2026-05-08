@@ -1,0 +1,9 @@
+{
+  "index_patterns": ["service-logs-*"],
+  "template": {
+    "settings": {
+      "index.lifecycle.name": "service-logs-policy"
+    }
+  },
+  "priority": 100
+}

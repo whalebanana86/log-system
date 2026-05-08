@@ -1,0 +1,9 @@
+{
+  "index_patterns": ["service-error-aggregates-*"],
+  "template": {
+    "settings": {
+      "index.lifecycle.name": "service-error-aggregates-policy"
+    }
+  },
+  "priority": 100
+}

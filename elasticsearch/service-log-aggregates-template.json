@@ -1,0 +1,9 @@
+{
+  "index_patterns": ["service-log-aggregates-*"],
+  "template": {
+    "settings": {
+      "index.lifecycle.name": "service-log-aggregates-policy"
+    }
+  },
+  "priority": 100
+}

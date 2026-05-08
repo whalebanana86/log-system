@@ -1,0 +1,48 @@
+# Gradle / build outputs
+.gradle/
+build/
+out/
+bin/
+target/
+
+# Keep the Gradle wrapper committed
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE files
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+# Eclipse / STS
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Logs
+*.log
+logs/
+
+# Environment and local override files
+.env
+.env.*
+!.env.example
+*.local
+application-local.properties
+application-*.local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
